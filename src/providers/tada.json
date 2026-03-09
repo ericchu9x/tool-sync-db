@@ -1,0 +1,30 @@
+{
+  "key": "{gameCode}",
+  "name": "{name}",
+  "providerId": "mzf7tvszca5k6whkqpawe09j",
+  "urlPattern": "https://wbwebapi.kjatada186.com/game-launch/{code}/{assetCode}/{gameId}/2/",
+  "providerOriginalId": "{assetCode}",
+  "baseBet": "{baseBet}",
+  "rtp": 96.77,
+  "maxWin": 10000,
+  "logicUrlPattern": "http://service-marketing-2/{repoName}.revenge-games.dev",
+  "operatorCodes": ["tddemo", "demo"],
+  "defaultCheats": [
+    "IS_TRIGGER_WIN",
+    "IS_TRIGGER_BIG_WIN",
+    "IS_TRIGGER_MEGA_WIN",
+    "IS_TRIGGER_SUPER_MEGA_WIN",
+    "IS_TRIGGER_FREE_SPINS"
+  ],
+  "betSettings": [
+    {
+      "currency": "USD",
+      "betSizes": [0.2, 0.4, 0.6, 1, 2, 4, 8, 10, 12, 15, 20, 25, 30, 40],
+      "betLevels": [1],
+      "betSizeDefault": 0.6,
+      "betLevelDefault": 1,
+      "minBet": 0.2,
+      "maxBet": 100
+    }
+  ]
+}

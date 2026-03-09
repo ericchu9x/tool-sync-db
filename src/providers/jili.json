@@ -1,0 +1,32 @@
+{
+  "key": "{gameCode}",
+  "name": "{name}",
+  "providerId": "b4550odprfey77gkpu0e47i2",
+  "urlPattern": "https://wbwebapi.djajili387.com/game-launch/{code}/{assetCode}/{gameId}/2/",
+  "providerOriginalId": "{gameCode}",
+  "baseBet": "{baseBet}",
+  "rtp": 96.5,
+  "maxWin": 10000,
+  "logicUrlPattern": "http://service-marketing-2/{repoName}.revenge-games.dev",
+  "operatorCodes": ["demo", "jilidemo"],
+  "defaultCheats": [
+    "IS_TRIGGER_WIN",
+    "IS_TRIGGER_BIG_WIN",
+    "IS_TRIGGER_MEGA_WIN",
+    "IS_TRIGGER_SUPER_MEGA_WIN",
+    "IS_TRIGGER_FREE_SPINS"
+  ],
+  "betSettings": [
+    {
+      "currency": "USD",
+      "betSizes": [
+        0.1, 0.25, 0.5, 0.75, 1, 1.5, 2, 3, 4, 5, 8, 10, 15, 20, 30, 50
+      ],
+      "betLevels": [1],
+      "betSizeDefault": 0.1,
+      "betLevelDefault": 1,
+      "minBet": 0.1,
+      "maxBet": 50
+    }
+  ]
+}

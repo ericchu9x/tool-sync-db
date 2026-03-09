@@ -1,0 +1,113 @@
+<%- include('partials/head') %>
+
+<div class="tool-app">
+  <!-- Tool Header -->
+  <header class="tool-header">
+    <div class="tool-brand">
+      <div class="tool-logo"><i class="fas fa-gamepad"></i></div>
+      <div>
+        <h1>Game Init</h1>
+        <span class="tool-env"><i class="fas fa-circle"></i> DEV</span>
+      </div>
+    </div>
+    <nav class="tool-nav">
+      <a href="/upload" class="tool-nav-item active">
+        <i class="fas fa-file-import"></i> Import
+      </a>
+      <a href="/" class="tool-nav-item">
+        <i class="fas fa-clock-rotate-left"></i> History
+      </a>
+    </nav>
+  </header>
+
+  <!-- DB Connection Status -->
+  <div class="conn-bar" id="connBar">
+    <button class="conn-test-btn" id="testConnBtn"><i class="fas fa-plug"></i> Test Connection</button>
+    <div class="conn-status" id="connStatus" style="display:none">
+      <span id="entityStatus" class="conn-dot"></span>
+      <span id="mktStatus" class="conn-dot"></span>
+    </div>
+  </div>
+
+  <!-- Step 1: Provider -->
+  <section class="step">
+    <div class="step-label"><span class="step-num">1</span> Provider</div>
+    <div class="provider-pills">
+      <% providers.forEach(function(p) { %>
+        <button class="pill" data-provider="<%= p.key %>">
+          <%= p.name %>
+        </button>
+      <% }); %>
+    </div>
+    <div class="provider-meta" id="providerInfo" style="display:none">
+      <div class="meta-item">
+        <span class="meta-label">URL</span>
+        <code id="providerUrl">-</code>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Operators</span>
+        <code id="providerOps">-</code>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Currencies</span>
+        <code id="providerCurrencies">-</code>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Cheats</span>
+        <code id="providerCheats">-</code>
+      </div>
+      <a class="meta-download" id="downloadTemplate" href="#" download>
+        <i class="fas fa-download"></i> Download template
+      </a>
+    </div>
+  </section>
+
+  <!-- Step 2: Upload -->
+  <section class="step" id="uploadSection" style="opacity:0.35;pointer-events:none">
+    <div class="step-label"><span class="step-num">2</span> Upload Excel</div>
+    <div class="drop-area" id="dropZone">
+      <div class="drop-content" id="dropContent">
+        <i class="fas fa-file-arrow-up"></i>
+        <span>Drop <strong>.xlsx</strong> here or <em>click to browse</em></span>
+        <input type="file" id="fileInput" accept=".xlsx,.xls" hidden>
+      </div>
+      <div class="drop-progress" id="uploadProgress" style="display:none">
+        <div class="progress-track"><div class="progress-bar" id="progressFill"></div></div>
+        <span id="progressText">Uploading...</span>
+      </div>
+    </div>
+    <div class="file-badge" id="fileInfo" style="display:none">
+      <i class="fas fa-check-circle"></i>
+      <span id="fileName">-</span>
+      <span class="file-meta" id="fileSheets">-</span>
+      <button class="badge-clear" id="clearFile"><i class="fas fa-xmark"></i></button>
+    </div>
+  </section>
+
+  <!-- Step 3: Preview -->
+  <section class="step" id="previewSection" style="display:none">
+    <div class="step-label"><span class="step-num">3</span> Preview & Migrate</div>
+    <div class="sheet-tabs" id="sheetTabs"></div>
+    <div class="table-wrap" id="tableContainer"></div>
+    <div class="migrate-bar">
+      <div class="migrate-checks">
+        <label class="ck"><input type="checkbox" id="targetEntity" checked> Entity DB</label>
+        <label class="ck"><input type="checkbox" id="targetMkt" checked> Marketing DB</label>
+        <label class="ck" style="margin-left:10px;color:var(--orange)"><input type="checkbox" id="dryRun" checked> Dry Run</label>
+      </div>
+      <button class="btn-migrate" id="migrateBtn" disabled>
+        <i class="fas fa-bolt"></i> Migrate
+      </button>
+    </div>
+  </section>
+
+  <!-- Log -->
+  <section class="step" id="logSection" style="display:none">
+    <div class="step-label"><span class="step-num">4</span> Log <span class="log-badge" id="logBadge">pending</span></div>
+    <div class="log-box" id="logContainer">
+      <span class="log-empty">Waiting...</span>
+    </div>
+  </section>
+</div>
+
+<%- include('partials/footer') %>

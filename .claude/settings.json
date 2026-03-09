@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/fetch/project/tools-pp-game-clone-db-bootstrap/**)",
+      "Bash(file /Users/fetch/project/tools-pp-game-clone-db-bootstrap/*.xlsx)",
+      "Bash(npm init -y)",
+      "Bash(npm install @nestjs/core @nestjs/common @nestjs/platform-express rxjs reflect-metadata ejs @nestjs/config @nestjs/serve-static multer pg typeorm @nestjs/typeorm express)",
+      "Bash(npm install -D typescript @types/node @types/express @types/multer @types/ejs ts-node tsconfig-paths @nestjs/cli)",
+      "Bash(sudo chown -R 501:20 \"/Users/fetch/.npm\")",
+      "Bash(pnpm --version)",
+      "Bash(pnpm install @nestjs/core @nestjs/common @nestjs/platform-express rxjs reflect-metadata ejs @nestjs/config multer pg xlsx)",
+      "Bash(pnpm install -D typescript @types/node @types/express @types/multer ts-node tsconfig-paths @nestjs/cli)"
+    ]
+  }
+}

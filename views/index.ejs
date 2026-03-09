@@ -1,0 +1,34 @@
+<%- include('partials/head') %>
+
+<div class="tool-app">
+  <header class="tool-header">
+    <div class="tool-brand">
+      <div class="tool-logo"><i class="fas fa-gamepad"></i></div>
+      <div>
+        <h1>Game Init</h1>
+        <span class="tool-env"><i class="fas fa-circle"></i> DEV</span>
+      </div>
+    </div>
+    <nav class="tool-nav">
+      <a href="/upload" class="tool-nav-item">
+        <i class="fas fa-file-import"></i> Import
+      </a>
+      <a href="/" class="tool-nav-item active">
+        <i class="fas fa-clock-rotate-left"></i> History
+      </a>
+    </nav>
+  </header>
+
+  <section class="step">
+    <div class="empty-state">
+      <i class="fas fa-rocket"></i>
+      <h3>Get started</h3>
+      <p>Upload an Excel file to initialize game data across Entity and Marketing databases.</p>
+      <a href="/upload" class="btn-migrate" style="display:inline-flex;text-decoration:none">
+        <i class="fas fa-file-import"></i> Go to Import
+      </a>
+    </div>
+  </section>
+</div>
+
+<%- include('partials/footer') %>

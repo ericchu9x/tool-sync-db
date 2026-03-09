@@ -1,0 +1,55 @@
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="logo">
+      <div class="logo-icon">
+        <i class="fas fa-gamepad"></i>
+      </div>
+      <div class="logo-text">
+        <h1>Game Tools</h1>
+        <span class="logo-sub">Database Manager</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="sidebar-nav">
+    <div class="nav-section">
+      <span class="nav-section-title">Main</span>
+      <a href="/" class="nav-item <%= activeSection === 'dashboard' ? 'active' : '' %>">
+        <i class="fas fa-chart-pie"></i>
+        <span>Dashboard</span>
+      </a>
+    </div>
+
+    <div class="nav-section">
+      <span class="nav-section-title">Game Init</span>
+      <a href="/upload" class="nav-item <%= activeSection === 'upload' ? 'active' : '' %>">
+        <i class="fas fa-file-excel"></i>
+        <span>Import Excel</span>
+        <span class="nav-badge">New</span>
+      </a>
+      <a href="#" class="nav-item <%= activeSection === 'migrate' ? 'active' : '' %>">
+        <i class="fas fa-database"></i>
+        <span>Migrate to DB</span>
+      </a>
+      <a href="#" class="nav-item <%= activeSection === 'history' ? 'active' : '' %>">
+        <i class="fas fa-clock-rotate-left"></i>
+        <span>History</span>
+      </a>
+    </div>
+
+    <div class="nav-section">
+      <span class="nav-section-title">Settings</span>
+      <a href="#" class="nav-item <%= activeSection === 'connections' ? 'active' : '' %>">
+        <i class="fas fa-plug"></i>
+        <span>DB Connections</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="env-badge">
+      <span class="env-dot"></span>
+      DEV Environment
+    </div>
+  </div>
+</aside>
